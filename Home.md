@@ -15,4 +15,9 @@ sysadmin@appserver:/path/to/canvas/vendor$ cd QTIMigrationTool
 sysadmin@appserver:/path/to/canvas/vendor/QTIMigrationTool$ chmod +x migrate.py
 ```
 
-Once the tool is in the `vendor` directory you shouldn't need to do anything else to make it work.
+Once the tool is in the `vendor` directory you will need to restart (or start) the delayed jobs daemons:
+
+```
+sysadmin@appserver:~$ cd /path/to/canvas
+sysadmin@appserver:/path/to/canvas$ script/delayed_job restart
+```
