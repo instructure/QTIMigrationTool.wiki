@@ -5,7 +5,7 @@ This tool has been modified to be used with the [Instructure Canvas](https://git
 ## Canvas Setup Instructions
 You need to have Python 2.5 or newer (but not Python 3 or newer) installed in order to use the migration tool. Basically all Linux distributions come with a Python 2.5 compatible interpreter these days, as well as OS X, so you shouldn't need to worry about installing it. 
 
-Running the tool also requires the [lxml python library](http://lxml.de/). The easiest way to install that would be to use the [Python Package Index (pip)](https://pypi.python.org/pypi/pip), and simply run 
+Running the tool also requires the [lxml python library](http://lxml.de/). The easiest way to install it would be to use the [Python Package Index (pip)](https://pypi.python.org/pypi/pip), and simply run 
 `pip install lxml`.
 
 This tool needs to be in the the `vendor` directory of your Canvas install in order for QTI importing to work. Once the package is there you need to make sure the `migrate.py` file is executable by the Canvas processes.
