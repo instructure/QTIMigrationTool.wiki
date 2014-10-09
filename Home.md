@@ -21,3 +21,5 @@ Once the tool is in the `vendor` directory you will need to restart (or start) t
 sysadmin@appserver:~$ cd /path/to/canvas
 sysadmin@appserver:/path/to/canvas$ script/delayed_job restart
 ```
+
+Note: Running the tool requires the [lxml python library](http://lxml.de/)
